@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Instalamos – Ayuda en casa, hoy mismo</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Instalamos</a>
+      <nav class="nav-links">
+        <a href="services.html">Servicios</a>
+        <a href="how-it-works.html">Cómo funciona</a>
+        <a href="#trabajos">✅ Trabajos</a>
+        <a href="#seguimiento">🏗️ Seguimiento</a>
+        <a href="become-a-pro.html">Sé un Pro</a>
+        <a href="login.html" class="btn btn-outline">Iniciar sesión</a>
+        <a href="register.html" class="btn btn-primary">Registrarse</a>
+        <a href="tel:+573138215392" class="btn btn-call" aria-label="Llamar ahora">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.26h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.9a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.02z"/></svg>
+          Llamar
+        </a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">&#9776;</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="services.html">Servicios</a>
+      <a href="how-it-works.html">Cómo funciona</a>
+      <a href="#trabajos">✅ Trabajos</a>
+      <a href="#seguimiento">🏗️ Seguimiento</a>
+      <a href="become-a-pro.html">Sé un Pro</a>
+      <a href="login.html">Iniciar sesión</a>
+      <a href="register.html">Registrarse</a>
+      <a href="tel:+573138215392" class="mobile-call-link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.26h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.9a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.02z"/></svg>
+        Llamar: 313 821 5392
+      </a>
+    </div>
+  </header>
+
+  <!-- BOTÓN FLOTANTE DE LLAMADA -->
+  <a href="tel:+573138215392" class="fab-call" aria-label="Llamar a Instalamos">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.26h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.9a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.02z"/></svg>
+    <span class="fab-call-label">313 821 5392</span>
+  </a>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Reserva ayuda de confianza<br />para tu hogar</h1>
+        <p>Profesionales verificados listos para ayudarte hoy mismo.</p>
+        <div class="search-bar">
+          <input type="text" placeholder="¿Qué necesitas instalar o reparar?" id="searchInput" />
+          <button class="btn btn-primary" onclick="handleSearch()">Buscar</button>
+        </div>
+      </div>
+      <div class="hero-categories">
+        <div class="cat-chip" onclick="goToCategory('ensamblaje')">
+          <svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          Ensamblaje
+        </div>
+        <div class="cat-chip" onclick="goToCategory('montaje')">
+          <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          Montaje
+        </div>
+        <div class="cat-chip" onclick="goToCategory('mudanza')">
+          <svg viewBox="0 0 24 24"><path d="M5 17H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v3"/><rect x="9" y="11" width="14" height="10" rx="2"/><circle cx="12" cy="21" r="1"/><circle cx="20" cy="21" r="1"/></svg>
+          Mudanza
+        </div>
+        <div class="cat-chip" onclick="goToCategory('limpieza')">
+          <svg viewBox="0 0 24 24"><path d="M3 9h18v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9z"/><path d="M3 9V7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2"/><path d="M12 12v6M8 12v6M16 12v6"/></svg>
+          Limpieza
+        </div>
+        <div class="cat-chip" onclick="goToCategory('exterior')">
+          <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 1 0 20A10 10 0 0 1 12 2z"/><path d="M12 2c-2.8 2.8-4 6-4 10s1.2 7.2 4 10M12 2c2.8 2.8 4 6 4 10s-1.2 7.2-4 10M2 12h20"/></svg>
+          Exterior
+        </div>
+        <div class="cat-chip" onclick="goToCategory('reparaciones')">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93A10 10 0 0 0 4.93 19.07M4.93 4.93A10 10 0 0 1 19.07 19.07M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>
+          Reparaciones
+        </div>
+        <div class="cat-chip" onclick="goToCategory('pintura')">
+          <svg viewBox="0 0 24 24"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2z"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>
+          Pintura
+        </div>
+        <div class="cat-chip" onclick="goToCategory('electricidad')">
+          <svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          Electricidad
+        </div>
+      </div>
+    </div>
+
+    <!-- Imagen hero principal -->
+    <div class="hero-image-strip">
+      <div class="hero-img-main">
+        <img
+          src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=1200&q=80&fit=crop"
+          alt="Profesional instalando muebles en un hogar"
+          loading="eager"
+        />
+        <div class="hero-img-badge">
+          <span class="badge-dot"></span>
+          3 Pros disponibles hoy cerca de ti
+        </div>
+      </div>
+      <div class="hero-img-side">
+        <img
+          src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=600&q=80&fit=crop"
+          alt="Electricista trabajando en instalación"
+          loading="eager"
+        />
+        <img
+          src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=80&fit=crop"
+          alt="Persona haciendo reparación en el hogar"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <span class="stat-number">3.4M+</span>
+        <span class="stat-label">Muebles ensamblados</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">1.5M+</span>
+        <span class="stat-label">Mudanzas completadas</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">1M+</span>
+        <span class="stat-label">Artículos montados</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">890K+</span>
+        <span class="stat-label">Hogares limpiados</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- EN ACCIÓN: galería de fotos reales -->
+  <section class="en-accion">
+    <div class="container">
+      <h2>Nuestros Pros en acción</h2>
+      <p class="en-accion-sub">Trabajo real, resultados reales. Así trabajan los profesionales de Instalamos.</p>
+      <div class="accion-grid">
+
+        <div class="accion-card accion-tall">
+          <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?w=800&q=80&fit=crop&crop=center" alt="Profesional ensamblando muebles en hogar" loading="lazy" />
+          <div class="accion-overlay">
+            <span class="accion-tag">Ensamblaje</span>
+            <p>Armado de muebles con precisión</p>
+          </div>
+        </div>
+
+        <div class="accion-card">
+          <img src="https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=700&q=80&fit=crop&crop=top" alt="Electricista revisando instalación" loading="lazy" />
+          <div class="accion-overlay">
+            <span class="accion-tag">Electricidad</span>
+            <p>Instalaciones seguras y certificadas</p>
+          </div>
+        </div>
+
+        <div class="accion-card">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80&fit=crop" alt="Persona pintando pared de casa" loading="lazy" />
+          <div class="accion-overlay">
+            <span class="accion-tag">Pintura</span>
+            <p>Acabados profesionales en interiores</p>
+          </div>
+        </div>
+
+        <div class="accion-card accion-wide">
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=1000&q=80&fit=crop" alt="Técnico realizando reparación en casa" loading="lazy" />
+          <div class="accion-overlay">
+            <span class="accion-tag">Reparaciones</span>
+            <p>Reparaciones menores con garantía de calidad</p>
+          </div>
+        </div>
+
+        <div class="accion-card">
+          <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=700&q=80&fit=crop&crop=center" alt="Pro revisando trabajo terminado" loading="lazy" />
+          <div class="accion-overlay">
+            <span class="accion-tag">Montaje</span>
+            <p>Montajes a medida para tu espacio</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- POPULAR PROJECTS -->
+  <section class="popular">
+    <div class="container">
+      <h2>Proyectos populares</h2>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works">
+    <div class="container hiw-with-photo">
+      <div class="hiw-photo-col">
+        <img
+          src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80&fit=crop&crop=center"
+          alt="Pareja trabajando juntos en renovación del hogar"
+          class="hiw-photo"
+          loading="lazy"
+        />
+        <div class="hiw-photo-badge">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="var(--accent2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          +890,000 trabajos completados
+        </div>
+      </div>
+      <div class="hiw-steps-col">
+        <h2>Cómo funciona</h2>
+        <div class="steps-grid">
+          <div class="step">
+            <div class="step-number">1</div>
+            <h3>Elige un Pro</h3>
+            <p>Filtra por precio, habilidades y reseñas para encontrar al profesional ideal.</p>
+          </div>
+          <div class="step">
+            <div class="step-number">2</div>
+            <h3>Agenda hoy mismo</h3>
+            <p>Programa tu servicio para hoy, esta semana o cuando mejor te convenga.</p>
+          </div>
+          <div class="step">
+            <div class="step-number">3</div>
+            <h3>Paga y valora</h3>
+            <p>Chatea, paga, deja propina y escribe tu reseña, todo en un solo lugar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="container">
+      <h2>Lo que dicen nuestros clientes</h2>
+      <div class="testimonials-grid" id="testimonialsGrid"></div>
+    </div>
+  </section>
+
+  <!-- GUARANTEE -->
+  <section class="guarantee">
+    <div class="container guarantee-grid">
+      <div class="guarantee-item">
+        <span class="guarantee-icon">
+          <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="var(--primary)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </span>
+        <h3>Satisfacción garantizada</h3>
+        <p>Si no estás satisfecho, trabajamos para solucionarlo.</p>
+      </div>
+      <div class="guarantee-item">
+        <span class="guarantee-icon">
+          <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="var(--accent2)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        </span>
+        <h3>Pros verificados</h3>
+        <p>Todos los profesionales pasan por una revisión de antecedentes antes de unirse.</p>
+      </div>
+      <div class="guarantee-item">
+        <span class="guarantee-icon">
+          <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="var(--accent3)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </span>
+        <h3>Soporte dedicado</h3>
+        <p>Atención amigable cuando la necesites, todos los días de la semana.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRABAJOS REALIZADOS -->
+  <section class="trabajos-section" id="trabajos">
+    <div class="container">
+
+      <!-- Encabezado -->
+      <div class="trabajos-header">
+        <div>
+          <h2>Trabajos realizados</h2>
+          <p>Proyectos completados por nuestros Pros verificados. Resultados reales, clientes satisfechos.</p>
+        </div>
+        <div class="trabajos-stats-mini" id="trabajosMiniStats"></div>
+      </div>
+
+      <!-- Filtros -->
+      <div class="trabajos-filters" id="trabajosFilters">
+        <button class="tj-filter active" data-cat="todos">Todos</button>
+        <button class="tj-filter" data-cat="ensamblaje">🔧 Ensamblaje</button>
+        <button class="tj-filter" data-cat="montaje">📺 Montaje</button>
+        <button class="tj-filter" data-cat="reparaciones">🏠 Reparaciones</button>
+        <button class="tj-filter" data-cat="limpieza">🧹 Limpieza</button>
+        <button class="tj-filter" data-cat="pintura">🎨 Pintura</button>
+        <button class="tj-filter" data-cat="electricidad">⚡ Electricidad</button>
+        <button class="tj-filter" data-cat="mudanza">📦 Mudanza</button>
+      </div>
+
+      <!-- Grid de trabajos -->
+      <div class="trabajos-grid" id="trabajosGrid"></div>
+
+      <!-- Ver más -->
+      <div class="trabajos-load-more">
+        <button class="btn btn-outline" id="btnVerMas" onclick="verMasTrabajos()">Ver más trabajos</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MODAL: Detalle de trabajo -->
+  <div class="modal-overlay" id="modalTrabajo" role="dialog" aria-modal="true" aria-label="Detalle del trabajo">
+    <div class="modal-card modal-trabajo-card">
+      <div class="modal-header">
+        <h3 id="modalTrabajoTitle">Detalle del trabajo</h3>
+        <button class="modal-close" onclick="closeModal('modalTrabajo')" aria-label="Cerrar">✕</button>
+      </div>
+      <div id="modalTrabajoBody"></div>
+    </div>
+  </div>
+
+  <!-- SEGUIMIENTO DE OBRA -->
+  <section class="tracking-section" id="seguimiento">
+    <div class="container">
+      <div class="tracking-header">
+        <span class="tracking-badge">🏗️ Nuevo</span>
+        <h2>Seguimiento de tu obra en tiempo real</h2>
+        <p>Inspecciona el avance, gestiona pendientes, comunica a contratistas y recibe reportes — todo desde un solo lugar.</p>
+      </div>
+
+      <!-- DEMO DASHBOARD -->
+      <div class="tracking-dashboard">
+
+        <!-- Sidebar de proyectos -->
+        <div class="tracking-sidebar">
+          <h4>Mis proyectos</h4>
+          <div class="project-list" id="trackingProjectList"></div>
+          <button class="btn btn-primary btn-sm" onclick="openNewProjectModal()" style="width:100%; margin-top:14px;">+ Nuevo proyecto</button>
+        </div>
+
+        <!-- Panel principal -->
+        <div class="tracking-main">
+
+          <!-- Barra superior del proyecto activo -->
+          <div class="tracking-topbar">
+            <div>
+              <h3 id="activeProjectName">Remodelación Cocina</h3>
+              <span class="tracking-status-badge status-active" id="activeProjectStatus">En progreso</span>
+            </div>
+            <div class="tracking-topbar-actions">
+              <button class="btn-icon" title="Exportar PDF" onclick="showToast('Generando reporte PDF…')">📄</button>
+              <button class="btn-icon" title="Exportar Excel" onclick="showToast('Exportando a Excel…')">📊</button>
+              <button class="btn-icon" title="Compartir" onclick="showToast('Enlace copiado al portapapeles')">🔗</button>
+            </div>
+          </div>
+
+          <!-- Progreso general -->
+          <div class="tracking-progress-bar-wrap">
+            <div class="tracking-progress-info">
+              <span>Avance general</span>
+              <span id="progressPercent">68%</span>
+            </div>
+            <div class="tracking-progress-track">
+              <div class="tracking-progress-fill" id="progressFill" style="width: 68%"></div>
+            </div>
+          </div>
+
+          <!-- KPI Cards -->
+          <div class="tracking-kpis" id="trackingKpis"></div>
+
+          <!-- Tabs + barra de acción fija -->
+          <div class="tracking-tabs-wrap">
+            <div class="tracking-tabs">
+              <button class="tracking-tab active" data-tab="tareas">📋 Tareas</button>
+              <button class="tracking-tab" data-tab="inspecciones">🔍 Inspecciones</button>
+              <button class="tracking-tab" data-tab="bitacora">📓 Bitácora</button>
+              <button class="tracking-tab" data-tab="equipo">👷 Equipo</button>
+            </div>
+
+            <!-- Barra de acción: siempre visible, cambia según el tab activo -->
+            <div class="tab-action-bar">
+              <!-- Tareas -->
+              <div class="tab-action" id="action-tareas">
+                <select id="taskFilter" onchange="renderTasks()" class="task-filter-select">
+                  <option value="all">Todas las tareas</option>
+                  <option value="pendiente">Pendientes</option>
+                  <option value="en-progreso">En progreso</option>
+                  <option value="completada">Completadas</option>
+                </select>
+                <button class="btn btn-primary btn-sm" onclick="openAddTaskModal()">+ Agregar tarea</button>
+              </div>
+              <!-- Inspecciones -->
+              <div class="tab-action" id="action-inspecciones">
+                <button class="btn btn-primary btn-sm" onclick="openInspectionModal()">+ Nueva inspección</button>
+              </div>
+              <!-- Bitácora -->
+              <div class="tab-action" id="action-bitacora">
+                <input type="text" id="bitacoraInput" placeholder="Escribe una nota o novedad del día…" class="bitacora-input" />
+                <button class="btn btn-primary btn-sm" onclick="addBitacoraEntry()">Registrar</button>
+              </div>
+              <!-- Equipo: sin acción -->
+              <div class="tab-action" id="action-equipo"></div>
+            </div>
+          </div>
+
+          <!-- Tab: Tareas -->
+          <div class="tracking-tab-content active" id="tab-tareas">
+            <div class="task-list" id="taskList"></div>
+          </div>
+
+          <!-- Tab: Inspecciones -->
+          <div class="tracking-tab-content" id="tab-inspecciones">
+            <div class="inspections-grid" id="inspectionsList"></div>
+          </div>
+
+          <!-- Tab: Bitácora -->
+          <div class="tracking-tab-content" id="tab-bitacora">
+            <div class="bitacora-list" id="bitacoraList"></div>
+          </div>
+
+          <!-- Tab: Equipo -->
+          <div class="tracking-tab-content" id="tab-equipo">
+            <div class="team-grid" id="teamGrid"></div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Features highlight -->
+      <div class="tracking-features">
+        <div class="tracking-feature">
+          <span class="tf-icon">🔔</span>
+          <h4>Notificaciones automáticas</h4>
+          <p>Cada contratista recibe alertas al instante cuando se le asigna una tarea o se detecta una imperfección.</p>
+        </div>
+        <div class="tracking-feature">
+          <span class="tf-icon">📸</span>
+          <h4>Registro fotográfico</h4>
+          <p>Adjunta fotos a cada inspección para documentar el estado real de la obra en cada etapa.</p>
+        </div>
+        <div class="tracking-feature">
+          <span class="tf-icon">📄</span>
+          <h4>Reportes PDF / Excel</h4>
+          <p>Genera informes detallados del avance para compartir con clientes, interventores o directivos.</p>
+        </div>
+        <div class="tracking-feature">
+          <span class="tf-icon">📱</span>
+          <h4>Funciona sin internet</h4>
+          <p>La app guarda la información localmente y sincroniza cuando recuperas la señal.</p>
+        </div>
+        <div class="tracking-feature">
+          <span class="tf-icon">🤝</span>
+          <h4>Actas de entrega</h4>
+          <p>Digitaliza las actas de entrega y posventas para tener trazabilidad completa de cada unidad.</p>
+        </div>
+        <div class="tracking-feature">
+          <span class="tf-icon">📉</span>
+          <h4>Reduce imperfecciones</h4>
+          <p>Hasta un 90% de reducción de imperfecciones gracias al seguimiento sistemático en tiempo real.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL: Nueva tarea -->
+  <div class="modal-overlay" id="modalAddTask" role="dialog" aria-modal="true" aria-label="Agregar tarea">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Nueva tarea</h3>
+        <button class="modal-close" onclick="closeModal('modalAddTask')" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="form-group">
+        <label for="newTaskName">Descripción</label>
+        <input type="text" id="newTaskName" placeholder="Ej: Instalar cerámica baño principal" />
+      </div>
+      <div class="form-group">
+        <label for="newTaskAssignee">Responsable</label>
+        <input type="text" id="newTaskAssignee" placeholder="Nombre del contratista" />
+      </div>
+      <div class="form-group">
+        <label for="newTaskDate">Fecha límite</label>
+        <input type="date" id="newTaskDate" />
+      </div>
+      <div class="form-group">
+        <label for="newTaskPriority">Prioridad</label>
+        <select id="newTaskPriority">
+          <option value="alta">🔴 Alta</option>
+          <option value="media" selected>🟡 Media</option>
+          <option value="baja">🟢 Baja</option>
+        </select>
+      </div>
+      <div style="display:flex; gap:12px; margin-top:8px;">
+        <button class="btn btn-primary" style="flex:1;" onclick="saveNewTask()">Guardar tarea</button>
+        <button class="btn btn-outline" style="flex:1;" onclick="closeModal('modalAddTask')">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Nueva inspección -->
+  <div class="modal-overlay" id="modalInspection" role="dialog" aria-modal="true" aria-label="Nueva inspección">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Nueva inspección</h3>
+        <button class="modal-close" onclick="closeModal('modalInspection')" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="form-group">
+        <label for="inspArea">Área / Zona</label>
+        <input type="text" id="inspArea" placeholder="Ej: Cocina, Baño 1, Fachada…" />
+      </div>
+      <div class="form-group">
+        <label for="inspObs">Observaciones</label>
+        <textarea id="inspObs" placeholder="Describe las imperfecciones o el estado del área…"></textarea>
+      </div>
+      <div class="form-group">
+        <label for="inspResult">Resultado</label>
+        <select id="inspResult">
+          <option value="aprobado">✅ Aprobado</option>
+          <option value="observacion">⚠️ Con observación</option>
+          <option value="rechazado">❌ Rechazado</option>
+        </select>
+      </div>
+      <div style="display:flex; gap:12px; margin-top:8px;">
+        <button class="btn btn-primary" style="flex:1;" onclick="saveInspection()">Guardar</button>
+        <button class="btn btn-outline" style="flex:1;" onclick="closeModal('modalInspection')">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Nuevo proyecto -->
+  <div class="modal-overlay" id="modalNewProject" role="dialog" aria-modal="true" aria-label="Nuevo proyecto">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Nuevo proyecto</h3>
+        <button class="modal-close" onclick="closeModal('modalNewProject')" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="form-group">
+        <label for="newProjName">Nombre del proyecto</label>
+        <input type="text" id="newProjName" placeholder="Ej: Remodelación sala-comedor" />
+      </div>
+      <div class="form-group">
+        <label for="newProjAddress">Dirección</label>
+        <input type="text" id="newProjAddress" placeholder="Dirección de la obra" />
+      </div>
+      <div style="display:flex; gap:12px; margin-top:8px;">
+        <button class="btn btn-primary" style="flex:1;" onclick="saveNewProject()">Crear proyecto</button>
+        <button class="btn btn-outline" style="flex:1;" onclick="closeModal('modalNewProject')">Cancelar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA BECOME A PRO -->
+  <section class="cta-pro">
+    <div class="container cta-inner">
+      <div>
+        <h2>¿Eres un profesional?</h2>
+        <p>Únete a Instalamos y empieza a ganar dinero con tus habilidades.</p>
+      </div>
+      <a href="become-a-pro.html" class="btn btn-white">Conviértete en Pro</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Instalamos</a>
+        <p>Conectamos personas con profesionales de confianza para tareas del hogar.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Descubrir</h4>
+        <a href="become-a-pro.html">Sé un Pro</a>
+        <a href="services.html">Todos los servicios</a>
+        <a href="locations.html">Servicios por ciudad</a>
+        <a href="cost-guides.html">Guías de precios</a>
+      </div>
+      <div class="footer-col">
+        <h4>Empresa</h4>
+        <a href="about.html">Sobre nosotros</a>
+        <a href="careers.html">Empleos</a>
+        <a href="blog.html">Blog</a>
+        <a href="press.html">Prensa</a>
+      </div>
+      <div class="footer-col">
+        <h4>Ayuda</h4>
+        <a href="support.html">Centro de ayuda</a>
+        <a href="terms.html">Términos</a>
+        <a href="privacy.html">Privacidad</a>
+        <a href="legal.html">Legal</a>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2026 Instalamos. Todos los derechos reservados.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Facebook">📘</a>
+        <a href="#" aria-label="Instagram">📸</a>
+        <a href="#" aria-label="TikTok">🎵</a>
+        <a href="#" aria-label="LinkedIn">💼</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/tracking.js"></script>
+</body>
+</html>
